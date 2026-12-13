@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Twenty Evenements — Décoration &amp; scénographie d'événements</title>
+  <meta name="description" content="Twenty Evenements imagine et installe la décoration de vos mariages, événements privés et soirées professionnelles. Prestations sur mesure et clé en main.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Twenty Evenements — Accueil">
+        <img src="assets/logo.png" alt="Twenty Evenements" width="44" height="44">
+        <span>Twenty Evenements</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact" class="btn btn-sm">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Décoration &amp; scénographie événementielle</p>
+          <h1>Des décors élégants, pensés pour vivre votre événement sans stress.</h1>
+          <p class="lead">Mariages, célébrations privées ou soirées d'entreprise : Twenty Evenements crée une mise en scène harmonieuse, livrée et installée avec soin.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/33761788202?text=Bonjour%20Twenty%20Evenements%2C%20je%20souhaite%20discuter%20de%20mon%20%C3%A9v%C3%A9nement." target="_blank" rel="noopener noreferrer">Discuter sur WhatsApp</a>
+            <a class="btn btn-ghost" href="#realisations">Voir les réalisations</a>
+          </div>
+          <p class="hero-meta">
+            <a href="tel:+33761788202">07 61 78 82 02</a> · <a href="mailto:twentyevenements.contact@gmail.com">twentyevenements.contact@gmail.com</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/images/hero-mariage.webp" alt="Décoration de table de mariage réalisée par Twenty Evenements" width="900" height="1100" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Nos prestations</p>
+          <h2>Un seul interlocuteur pour une ambiance cohérente</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <img src="assets/images/mariage-table-1.webp" alt="Décoration de mariage" width="600" height="420" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Mariages</h3>
+              <p>Décoration des tables, panneau de bienvenue, plan de table, photocall et espace livre d'or coordonnés à votre thème.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/prive-bapteme.webp" alt="Décoration d'événement privé" width="600" height="420" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Événements privés</h3>
+              <p>Anniversaires adultes et enfants, baptêmes, gender reveal, EVJF et demandes en mariage mis en scène dans le détail.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/pro-soiree.webp" alt="Décoration d'événement professionnel" width="600" height="420" loading="lazy" decoding="async">
+            <div class="card-body">
+              <h3>Événements professionnels</h3>
+              <p>Soirées d'entreprise, inaugurations, journées pro et arbres de Noël pensés à l'image de votre marque.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Échange &amp; inspirations</h3>
+            <p>Vous partagez votre date, votre lieu et l'ambiance souhaitée.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Proposition sur mesure</h3>
+            <p>Nous composons une sélection harmonieuse adaptée à votre budget.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Installation clé en main</h3>
+            <p>Livraison, mise en place et reprise après l'événement pour zéro charge mentale.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Nos dernières réalisations</h2>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrer les réalisations">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Tout voir</button>
+          <button class="filter-btn" type="button" data-filter="mariages" aria-pressed="false">Mariages</button>
+          <button class="filter-btn" type="button" data-filter="particuliers" aria-pressed="false">Particuliers</button>
+          <button class="filter-btn" type="button" data-filter="pro" aria-pressed="false">Professionnels</button>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item" data-category="mariages">
+            <button type="button" class="gallery-trigger" data-full="assets/images/mariage-table-2.webp" data-caption="Décoration de tables — Mariage">
+              <img src="assets/images/mariage-table-2.webp" alt="Décoration de tables de mariage" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Mariage · Décoration des tables</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="mariages">
+            <button type="button" class="gallery-trigger" data-full="assets/images/mariage-plan.webp" data-caption="Plan de table sur mesure — Mariage">
+              <img src="assets/images/mariage-plan.webp" alt="Plan de table de mariage" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Mariage · Plan de table</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="mariages">
+            <button type="button" class="gallery-trigger" data-full="assets/images/mariage-photocall.webp" data-caption="Espace photocall — Mariage">
+              <img src="assets/images/mariage-photocall.webp" alt="Photocall de mariage" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Mariage · Photocall</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="mariages">
+            <button type="button" class="gallery-trigger" data-full="assets/images/mariage-bienvenue.webp" data-caption="Panneau de bienvenue — Mariage">
+              <img src="assets/images/mariage-bienvenue.webp" alt="Panneau de bienvenue de mariage" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Mariage · Panneau de bienvenue</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="particuliers">
+            <button type="button" class="gallery-trigger" data-full="assets/images/prive-anniv.webp" data-caption="Décoration d'anniversaire adulte">
+              <img src="assets/images/prive-anniv.webp" alt="Décoration d'anniversaire adulte" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Particuliers · Anniversaire</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="particuliers">
+            <button type="button" class="gallery-trigger" data-full="assets/images/prive-gender.webp" data-caption="Scénographie Gender Reveal">
+              <img src="assets/images/prive-gender.webp" alt="Décoration Gender Reveal" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Particuliers · Gender Reveal</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="particuliers">
+            <button type="button" class="gallery-trigger" data-full="assets/images/prive-demande.webp" data-caption="Mise en scène demande en mariage">
+              <img src="assets/images/prive-demande.webp" alt="Décoration demande en mariage" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Particuliers · Demande en mariage</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="pro">
+            <button type="button" class="gallery-trigger" data-full="assets/images/pro-inauguration.webp" data-caption="Décoration d'inauguration professionnelle">
+              <img src="assets/images/pro-inauguration.webp" alt="Décoration d'inauguration" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Pro · Inauguration</figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="pro">
+            <button type="button" class="gallery-trigger" data-full="assets/images/pro-noel.webp" data-caption="Décoration Arbre de Noël d'entreprise">
+              <img src="assets/images/pro-noel.webp" alt="Décoration Arbre de Noël" width="600" height="450" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Pro · Arbre de Noël</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-photos">
+          <img src="assets/images/apropos-1.webp" alt="L'équipe Twenty Evenements" width="600" height="750" loading="lazy" decoding="async">
+          <img src="assets/images/apropos-2.webp" alt="Détails de préparation Twenty Evenements" width="600" height="750" loading="lazy" decoding="async">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">À propos</p>
+          <h2>Le sens du détail au service de vos grands moments</h2>
+          <p>Chez Twenty Evenements, chaque événement est pensé comme une histoire à part entière. De la première idée jusqu'au démontage, nous veillons à l'équilibre des matières, des lumières et des volumes pour créer un souvenir durable pour vous et vos invités.</p>
+          <p>Vous profitez pleinement de vos proches ou de vos équipes : nous gérons toute la mise en scène.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-box">
+        <p class="eyebrow">Contact</p>
+        <h2>Parlons de votre prochain événement</h2>
+        <p class="lead">Écrivez-nous directement sur WhatsApp ou par e-mail en précisant la date, le lieu et le type d'événement souhaité.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://wa.me/33761788202?text=Bonjour%20Twenty%20Evenements%2C%20je%20souhaite%20un%20devis%20pour%20un%20%C3%A9v%C3%A9nement." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:twentyevenements.contact@gmail.com?subject=Demande%20de%20devis%20-%20Twenty%20Evenements">Envoyer un e-mail</a>
+        </div>
+        <p class="contact-details">
+          Téléphone : <a href="tel:+33761788202">07 61 78 82 02</a> · E-mail : <a href="mailto:twentyevenements.contact@gmail.com">twentyevenements.contact@gmail.com</a>
+        </p>
+        <!-- Emplacement prêt pour le lien Instagram à ajouter plus tard -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Twenty Evenements. Tous droits réservés.</p>
+      <p>Site statique sans cookies de suivi ni collecte de données.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Aperçu photo">
+    <button type="button" class="lightbox-close" aria-label="Fermer l'aperçu">×</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
